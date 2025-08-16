@@ -1,0 +1,25 @@
+.signup-text {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #4b5563;
+    font-weight: 500;
+}
+
+.signup-button {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    background-color: #10b981;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: auto;
+    display: inline-block; 
+}
+
+.signup-button:hover {
+    background-color: #059669;
+}

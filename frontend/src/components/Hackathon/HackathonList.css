@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+.hackathon-container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-family: 'Inter', sans-serif;
+}
+
+.hackathon-container h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hackathon-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0; 
+    padding: 0;
+    margin: 0;
+}
+
+.hackathon-item {
+    list-style: none; 
+    background-color: #fff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-bottom: 4rem;
+}
+
+.hackathon-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.hackathon-item strong {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #007bff;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.hackathon-item p {
+    font-size: 1rem;
+    color: #4b5563;
+    margin-bottom: 1rem;
+}
+
+.hackathon-item a {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background-color: #3b82f6;
+    color: white;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.hackathon-item a:hover {
+    background-color: #2563eb;
+}
+
+.hackathon-select {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fff;
+    cursor: pointer;
+    transition: border-color 0.2s ease;
+    margin-bottom: 2rem;
+}
+
+.hackathon-select:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+@media (max-width: 768px) {
+    .hackathon-container {
+        width: 90%;
+        padding: 1.5rem;
+    }
+}

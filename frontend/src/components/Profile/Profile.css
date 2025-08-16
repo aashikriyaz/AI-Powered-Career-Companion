@@ -1,0 +1,50 @@
+.profile-container {
+  max-width: 400px;
+  margin: 2rem auto; 
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 90%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  width: auto;
+  padding: 10px 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease; 
+}
+
+button:hover {
+  background-color: #1e40af;
+  transform: scale(1.05); 
+}
+
+.profile-details {
+  text-align: left;
+  padding: 1.5rem; 
+  background-color: #f9fafb;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.profile-details p {
+  font-size: 1rem;
+  margin: 10px 0;
+  padding: 5px 0;
+  border-bottom: 1px solid #ddd;
+}

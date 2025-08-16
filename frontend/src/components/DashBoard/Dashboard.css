@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+.dashboard-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.dashboard-container h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1rem;
+}
+
+.dashboard-container p {
+    font-size: 1rem;
+    color: #4b5563;
+    margin-bottom: 2rem;
+}
+
+.dashboard-buttons {
+    display: grid;
+    grid-template-columns: 1fr; 
+    gap: 1rem; 
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn.blue {
+    background-color: #3b82f6; 
+}
+
+.btn.green {
+    background-color: #10b981; 
+}
+
+.btn.purple {
+    background-color: #8b5cf6; 
+}
+
+.btn.red {
+    background-color: #ef4444;
+}
+.btn.black {
+    background-color: black; 
+}
+
+@media (min-width: 768px) {
+    .dashboard-buttons {
+        grid-template-columns: 1fr; 
+    }
+}

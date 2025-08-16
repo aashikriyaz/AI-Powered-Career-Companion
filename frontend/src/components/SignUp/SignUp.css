@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+.signup-container {
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.signup-container h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+}
+
+.signup-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.signup-container input {
+    padding: 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    transition: border-color 0.2s ease;
+}
+
+.signup-container input:focus {
+    border-color: #3b82f6;
+    outline: none;
+}
+
+.signup-container .error {
+    color: #dc2626;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+}
+
+.signup-text {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #4b5563;
+    font-weight: 500;
+}
+
+.signup-button {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    background-color: #10b981;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: auto;
+    display: inline-block;
+}
+
+.signup-button:hover {
+    background-color: #059669;
+}
+
+.signup-button:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+.signin-text {
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #4b5563;
+    font-weight: 500;
+}
+
+.signin-button {
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.5rem;
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    width: auto;
+    display: inline-block;
+}
+
+.signin-button:hover {
+    background-color: #2563eb;
+}
+
+.signup-container a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.signup-container a:hover {
+    color: #2563eb;
+    text-decoration: underline;
+}
